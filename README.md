@@ -46,11 +46,14 @@ text
 ## Results Format
 
 Each result shows:
+
 3/15/26 | 2:45 PM (Latest)
+
 Ahmed
+
 Order deal price discount 500
+
 (1/10 Unique)
-text
 
 ---
 
@@ -87,8 +90,11 @@ text
 ## Supported WhatsApp Export Format
 
 3/15/26, 2:45 PM - Ahmed: Hello
+
 3/15/26, 2:46 PM - Ahmed: Hello
+
 3/16/26, 3:00 PM - Ahmed: Order deal price
+
 
 The app finds duplicates across the entire chat and shows only the latest one.
 
